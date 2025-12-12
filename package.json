@@ -1,0 +1,19 @@
+{
+  "name": "hw4_expressapp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "country-data": "^0.0.31",
+    "ejs": "^3.1.10",
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2"
+  }
+}

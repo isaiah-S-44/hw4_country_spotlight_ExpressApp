@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<%- include('partials/head') %>
+<body>
+<%- include('partials/nav') %>
+
+<h1><%= pkgData.name %> 🇲🇽</h1>
+
+<div class="country-card">
+    <img src="/img/mexico.png" class="flag-large">
+
+    <p><%= wiki.description %></p>
+
+    <p>🌎 Region: <%= apiData.region %></p>
+    <p>🏙️ Capital: <%= apiData.capital %></p>
+    <p>💰 Currency: <%= pkgData.currencies.join(", ") %></p>
+    <p>📞 Calling Code: <%= pkgData.countryCallingCodes.join(", ") %></p>
+    <p>📐 Area: <%= apiData.area.toLocaleString() %> km²</p>
+    <p>👥 Population: <%= apiData.population.toLocaleString() %></p>
+</div>
+
+<%- include('partials/footer') %>
+</body>
+</html>

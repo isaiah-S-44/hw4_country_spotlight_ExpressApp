@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<%- include('partials/head') %>
+<body>
+
+<%- include('partials/nav') %>
+
+<h1>Random Country Spotlight</h1>
+
+<div class="country-card">
+    <h2><%= apiData.name.common %></h2>
+
+    <% if (apiData.flags && apiData.flags.png) { %>
+      <img src="<%= apiData.flags.png %>" class="flag-large" alt="Flag">
+    <% } %>
+
+    <p><%= wiki.description %></p>
+
+    <h3>Quick Facts</h3>
+    <p>🌏 Region: <%= apiData.region %></p>
+    <p>🏙️ Capital: <%= apiData.capital %></p>
+    <p>📐 Area: <%= apiData.area.toLocaleString() %> km²</p>
+    <p>👥 Population: <%= apiData.population.toLocaleString() %></p>
+</div>
+
+<%- include('partials/footer') %>
+</body>
+</html>
